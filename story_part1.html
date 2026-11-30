@@ -196,13 +196,14 @@
     }
 
     .dialogue-text {
-      font-size: 19px;
-      line-height: 1.65;
+      font-size: 18px;
+      line-height: 1.6;
       letter-spacing: 0;
       word-spacing: 3px;
       white-space: pre-wrap;
-      color: #f6f6f8;
+      overflow-wrap: break-word;
       word-break: keep-all;
+      color: #f6f6f8;
       margin-top: 4px;
     }
 
@@ -401,10 +402,10 @@
             const ctx = canvas.getContext('2d');
             ctx.imageSmoothingEnabled = false;
 
-            const sx = data.col * colW + (colW * 0.04);
-            const sy = data.row * rowH + (rowH * 0.02);
-            const sw = colW * 0.92;
-            const sh = rowH * 0.68;
+            const sx = data.col * colW + (colW * 0.08);
+            const sy = data.row * rowH + (rowH * 0.42);
+            const sw = colW * 0.84;
+            const sh = rowH * 0.45;
 
             ctx.drawImage(img, sx, sy, sw, sh, 0, 0, canvas.width, canvas.height);
             spriteImages[charId] = canvas;
